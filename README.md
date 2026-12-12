@@ -273,7 +273,7 @@ This project helps organizations:
 
 **Saranya Chandran S**
 
-Aspiring Data Analyst | Python | SQL | Power BI | Data Visualization
+Data Analyst | Python | SQL | Power BI | Data Visualization
 
 ---
 
